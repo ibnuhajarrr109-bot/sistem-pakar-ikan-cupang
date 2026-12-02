@@ -1,0 +1,23 @@
+body{font-family:'Nunito Sans',system-ui,sans-serif}
+h1,h2,h3,.font-display{font-family:'Sora',sans-serif}
+.view-enter{animation:enter .35s ease both}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:1.25rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:10px;padding:.55rem 1rem;font-weight:700;font-size:.9rem;transition:background .15s,transform .1s;cursor:pointer}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.btn-primary{background:#0D9488;color:#fff}
+.btn-primary:hover:not(:disabled){background:#0F766E}
+.btn-primary:active:not(:disabled){background:#115E59}
+.btn-ghost{background:#fff;border:1px solid #cbd5e1;color:#0F2D4A}
+.btn-ghost:hover:not(:disabled){background:#f1f5f9}
+.btn-danger{background:#e11d48;color:#fff}
+.btn-danger:hover:not(:disabled){background:#be123c}
+.input{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:.55rem .75rem;background:#fff}
+.sym{display:flex;gap:.6rem;align-items:center;border:1px solid #e2e8f0;border-radius:10px;padding:.6rem .75rem;cursor:pointer;transition:background .15s,border-color .15s}
+.sym:hover{background:#f0fdfa}
+.sym:has(input:checked){background:#ccfbf1;border-color:#14B8A6}
+.bar-fill{transition:width .9s cubic-bezier(.2,.8,.2,1)}
+:focus-visible{outline:3px solid #2DD4BF;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.no-print{display:none!important}body{background:#fff}.card{break-inside:avoid}}
